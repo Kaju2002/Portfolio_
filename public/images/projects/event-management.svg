@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#111827"/>
+  <circle cx="200" cy="180" r="160" fill="#2563EB" opacity="0.4"/>
+  <circle cx="980" cy="580" r="200" fill="#60A5FA" opacity="0.28"/>
+  <rect x="80" y="250" width="170" height="110" rx="16" fill="#1F2937" stroke="#3B82F6" stroke-width="3"/>
+  <rect x="290" y="250" width="170" height="110" rx="16" fill="#1F2937" stroke="#60A5FA" stroke-width="3"/>
+  <rect x="500" y="250" width="170" height="110" rx="16" fill="#1F2937" stroke="#93C5FD" stroke-width="3"/>
+  <text x="80" y="460" fill="#F9FAFB" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Event Management</text>
+  <text x="80" y="520" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="26">Placeholder cover</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#052E16"/>
+  <circle cx="980" cy="160" r="180" fill="#22C55E" opacity="0.4"/>
+  <circle cx="200" cy="600" r="200" fill="#86EFAC" opacity="0.22"/>
+  <text x="80" y="360" fill="#ECFDF5" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">GreenCard Marketplace</text>
+  <text x="80" y="430" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="26">Placeholder cover</text>
+</svg>

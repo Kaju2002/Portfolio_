@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#0B1220"/>
+  <circle cx="900" cy="200" r="190" fill="#F97316" opacity="0.35"/>
+  <circle cx="180" cy="560" r="210" fill="#2563EB" opacity="0.28"/>
+  <text x="80" y="360" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">Food Delivery App</text>
+  <text x="80" y="430" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="26">Placeholder cover</text>
+</svg>
