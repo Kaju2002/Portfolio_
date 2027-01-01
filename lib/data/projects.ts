@@ -32,8 +32,7 @@ export const projects: Project[] = [
   {
     id: "job-scam",
     title: "AI-Powered Job Scam Detection System",
-    period: "01/2026 – Present",
-    status: "Final Year Project — Ongoing",
+    period: "01/2026 – 11/2026",
     description:
       "4-component AI ecosystem for recruitment fraud. Fine-tuned DistilBERT for multi-label tactic detection, plus OpenCV + Tesseract OCR for chat screenshot analysis.",
     tech: [
