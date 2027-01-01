@@ -1,4 +1,4 @@
-# Ulakeswaran Kajanthan — Portfolio
+# Ulakeeswaran Kajanthan — Portfolio
 
 [Live portfolio](https://kajanthan-one.vercel.app/)
 
